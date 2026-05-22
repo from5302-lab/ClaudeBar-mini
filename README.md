@@ -23,6 +23,20 @@ Built in a single Swift file. No Xcode project, no dependencies beyond Apple's t
 - Swift 5.9+ (ships with Xcode 15+ or [Swift toolchain](https://swift.org/install/macos/))
 - Node.js (for `npx ccusage`)
 
+## Download
+
+Pre-built `.app` is available from the [Releases page](https://github.com/from5302-lab/ClaudeBar-mini/releases/latest) — **Apple Silicon only**.
+
+1. Download `ClaudeBar-mini-v*.zip` from the latest release and double-click to unzip.
+2. Drag `ClaudeBar-mini.app` into `/Applications`.
+3. First launch: right-click the app → **Open** → confirm in the dialog (Gatekeeper warns because the binary is ad-hoc signed, not Apple-notarized). Or remove the quarantine flag:
+
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/ClaudeBar-mini.app
+   ```
+
+Intel Macs need to [build from source](#build--run).
+
 ## Build & Run
 
 ```bash

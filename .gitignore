@@ -24,3 +24,6 @@ Package.resolved
 .idea/
 .vscode/
 *.swp
+
+# Release artifacts
+*.zip
