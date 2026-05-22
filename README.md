@@ -4,6 +4,10 @@ A colorful macOS menu bar gauge for Claude Code's 5-hour usage block.
 
 Built in a single Swift file. No Xcode project, no dependencies beyond Apple's toolchain and [ccusage](https://github.com/ryoppippi/ccusage).
 
+![menu bar gauge](screenshots/menubar.png)
+
+![card popover](screenshots/card.png)
+
 ## Features
 
 - Live progress gauge in the menu bar: `▰▰▰▱▱▱▱▱▱▱ 32% / 3h 24m`
